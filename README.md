@@ -30,3 +30,7 @@ Back up all important data before installation. Installation is local from the I
 - Performance depends strongly on the hardware; modern heavy websites may be demanding on systems with 1 GB RAM.
 
 See `DISCLAIMER.txt`, `LICENSE-JANIX.txt`, `THIRD-PARTY-LICENSES.txt`, and `SOURCE.md` before redistribution.
+
+
+<img width="1465" height="1074" alt="vejvy janix" src="https://github.com/user-attachments/assets/eb0b641c-7607-4cd5-8fb2-87c2f86154ff" />
+
