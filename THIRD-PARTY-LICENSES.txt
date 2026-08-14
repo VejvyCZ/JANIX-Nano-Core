@@ -1,0 +1,17 @@
+THIRD-PARTY LICENCE INDEX — JANIX Nano Core x86 v17
+
+The complete package-by-package declared licence identifier is in
+THIRD-PARTY-COMPONENTS.txt (generated from /lib/apk/db/installed). Installed
+licence texts and notices under /usr/share/licenses and /usr/share/doc are
+retained. This index does not replace those texts.
+
+Important families in this image include Linux kernel (GPL-2.0-only), Alpine
+Linux package set (per-package terms), BusyBox (GPL-2.0-only), musl (MIT),
+OpenRC (BSD-2-Clause), Xorg (primarily MIT/X11, per package), XFCE (GPL/LGPL,
+per package), GRUB (GPL-3.0-or-later), NetworkManager (GPL-2.0-or-later),
+PulseAudio (LGPL-2.1-or-later), ALSA (GPL/LGPL, per component), GTK (LGPL),
+LibreOffice (MPL-2.0/LGPL), Firefox ESR (MPL-2.0), and PenMount/inputattach
+related Linux input components (per package/source file terms).
+
+Copyleft components may require provision of complete Corresponding Source,
+including applicable build scripts and modifications. See SOURCE-OFFER.txt.

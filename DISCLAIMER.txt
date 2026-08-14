@@ -1,0 +1,23 @@
+ČESKY
+
+JANIX Nano Core je poskytován „tak, jak je“, bez záruky, v rozsahu povoleném platnými právními předpisy.
+
+Instalace operačního systému může měnit rozdělení disku, souborové systémy, zaváděcí konfiguraci a další data. Před instalací důrazně doporučujeme vytvořit zálohu všech důležitých dat. Uživatel provádí instalaci a používá JANIX na vlastní riziko.
+
+Autor nenese odpovědnost za ztrátu dat, výpadek provozu, nekompatibilitu hardwaru, poškození konfigurace, nemožnost spuštění jiného operačního systému ani jiné přímé či nepřímé škody, v rozsahu, v jakém takové omezení dovolují platné právní předpisy.
+
+JANIX Nano Core není určen pro bezpečnostně kritická použití, kde by chyba nebo selhání systému mohly vést k újmě na zdraví, životě nebo významné škodě na majetku. Průmyslové/GPIO funkce mohou ovlivnit fyzicky připojená zařízení. Uživatel odpovídá za správné zapojení a ověření bezpečného použití.
+
+Jednotlivé third-party součásti jsou poskytovány pod vlastními licencemi; jejich podmínky mají pro příslušné komponenty přednost.
+
+ENGLISH
+
+JANIX Nano Core is provided “as is”, without warranty, to the extent permitted by applicable law.
+
+Installing an operating system may alter disk partitions, filesystems, boot configuration, and other data. Back up all important data before installation. The user installs and uses JANIX at their own risk.
+
+The author is not liable for data loss, interruption of operations, hardware incompatibility, damaged configuration, inability to boot another operating system, or other direct or indirect loss, to the extent such a limitation is permitted by applicable law.
+
+JANIX Nano Core is not intended for safety-critical use where an error or failure could cause injury, loss of life, or substantial property damage. Industrial/GPIO functions can affect physically connected equipment. The user is responsible for correct wiring and for validating safe operation.
+
+Third-party components are supplied under their own licenses, which govern those components.

@@ -1,0 +1,9 @@
+JANIX ORIGINAL WORKS — TERMS
+
+Copyright © 2026 Jan Vejvoda
+www.jvelektronika.cz
+Czech Republic
+
+Unless a component states otherwise, the JANIX name, original visual identity, logo, wallpapers, icons, original sounds, documentation, and original JANIX programs are works of the author. Permission is granted to use and redistribute these works as part of unmodified copies of JANIX Nano Core x86 v17. Separate modification, repackaging, branding use, or commercial use requires the author's permission unless applicable law provides otherwise.
+
+This notice applies only to original JANIX works. It does not restrict, replace, or override any rights granted for third-party software under the GPL, LGPL, MPL, BSD, MIT, Apache, or any other applicable third-party license. Each third-party component remains governed by its own license.

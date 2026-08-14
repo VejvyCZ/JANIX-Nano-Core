@@ -1,0 +1,583 @@
+Name | Version | License | Origin/package | Upstream
+--- | --- | --- | --- | ---
+alpine-baselayout-data | 3.4.0-r0 | GPL-2.0-only | alpine-baselayout | https://git.alpinelinux.org/cgit/aports/tree/main/alpine-baselayout
+busybox | 1.35.0-r29 | GPL-2.0-only | busybox | https://busybox.net/
+busybox-binsh | 1.35.0-r29 | GPL-2.0-only | busybox | https://busybox.net/
+alpine-baselayout | 3.4.0-r0 | GPL-2.0-only | alpine-baselayout | https://git.alpinelinux.org/cgit/aports/tree/main/alpine-baselayout
+alpine-keys | 2.4-r1 | MIT | alpine-keys | https://alpinelinux.org
+ca-certificates-bundle | 20220614-r2 | MPL-2.0 AND MIT | ca-certificates | https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/
+libcrypto3 | 3.0.7-r0 | Apache-2.0 | openssl | https://www.openssl.org/
+libssl3 | 3.0.7-r0 | Apache-2.0 | openssl | https://www.openssl.org/
+ssl_client | 1.35.0-r29 | GPL-2.0-only | busybox | https://busybox.net/
+zlib | 1.2.13-r0 | Zlib | zlib | https://zlib.net/
+apk-tools | 2.12.10-r1 | GPL-2.0-only | apk-tools | https://gitlab.alpinelinux.org/alpine/apk-tools
+scanelf | 1.3.5-r1 | GPL-2.0-only | pax-utils | https://wiki.gentoo.org/wiki/Hardened/PaX_Utilities
+musl-utils | 1.2.3-r4 | MIT AND BSD-2-Clause AND GPL-2.0-or-later | musl | https://musl.libc.org/
+libc-utils | 0.7.2-r3 | BSD-2-Clause AND BSD-3-Clause | libc-dev | https://alpinelinux.org
+dbus-libs | 1.14.8-r0 | AFL-2.1 OR GPL-2.0-or-later | dbus | https://www.freedesktop.org/Software/dbus
+libexpat | 2.6.4-r0 | MIT | expat | https://libexpat.github.io/
+dbus | 1.14.8-r0 | AFL-2.1 OR GPL-2.0-or-later | dbus | https://www.freedesktop.org/Software/dbus
+brotli-libs | 1.0.9-r9 | MIT | brotli | https://github.com/google/brotli
+libbz2 | 1.0.8-r4 | bzip2-1.0.6 | bzip2 | https://sourceware.org/bzip2/
+libpng | 1.6.44-r0 | Libpng | libpng | http://www.libpng.org
+freetype | 2.12.1-r0 | FTL GPL-2.0-or-later | freetype | https://www.freetype.org/
+fontconfig | 2.14.1-r0 | MIT | fontconfig | https://www.freedesktop.org/wiki/Software/fontconfig
+encodings | 1.0.6-r0 | custom | encodings | http://xorg.freedesktop.org/
+libfontenc | 1.1.6-r0 | MIT | libfontenc | http://xorg.freedesktop.org/
+mkfontscale | 1.2.2-r1 | MIT | mkfontscale | http://xorg.freedesktop.org
+font-dejavu | 2.37-r3 | custom | font-dejavu | https://dejavu-fonts.github.io/
+libffi | 3.4.4-r0 | MIT | libffi | https://sourceware.org/libffi/
+libintl | 0.21.1-r1 | LGPL-2.1-or-later | gettext | https://www.gnu.org/software/gettext/gettext.html
+libblkid | 2.38.1-r1 | LGPL-2.1-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libmount | 2.38.1-r1 | LGPL-2.1-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+pcre2 | 10.42-r0 | BSD-3-Clause | pcre2 | https://pcre.org/
+glib | 2.74.7-r0 | LGPL-2.1-or-later | glib | https://developer.gnome.org/glib/
+accountsservice | 22.08.8-r0 | GPL-3.0-or-later | accountsservice | https://www.freedesktop.org/software/accountsservice/
+libxau | 1.0.10-r0 | MIT | libxau | http://xorg.freedesktop.org/
+libmd | 1.0.4-r0 | Public Domain | libmd | https://www.hadrons.org/software/libmd/
+libbsd | 0.11.7-r0 | BSD-3-Clause | libbsd | https://libbsd.freedesktop.org/
+libxdmcp | 1.1.4-r0 | MIT | libxdmcp | http://xorg.freedesktop.org/
+libxcb | 1.15-r0 | MIT | libxcb | https://xcb.freedesktop.org
+libx11 | 1.8.7-r0 | custom:XFREE86 | libx11 | http://xorg.freedesktop.org/
+libxext | 1.3.5-r0 | MIT | libxext | http://xorg.freedesktop.org/
+libxrender | 0.9.11-r0 | custom | libxrender | http://xorg.freedesktop.org/
+pixman | 0.42.2-r0 | MIT | pixman | https://gitlab.freedesktop.org/pixman
+cairo | 1.17.6-r3 | LGPL-2.0-or-later MPL-1.1 | cairo | https://cairographics.org/
+cairo-gobject | 1.17.6-r3 | LGPL-2.0-or-later MPL-1.1 | cairo | https://cairographics.org/
+libgcc | 12.2.1_git20220924-r4 | GPL-2.0-or-later LGPL-2.1-or-later | gcc | https://gcc.gnu.org
+pkgconf | 1.9.4-r0 | ISC | pkgconf | https://git.sr.ht/~kaniini/pkgconf
+xz-libs | 5.2.9-r0 | GPL-2.0-or-later AND Public-Domain AND LGPL-2.1-or-later | xz | https://tukaani.org/xz
+libxml2 | 2.10.4-r0 | MIT | libxml2 | http://www.xmlsoft.org/
+shared-mime-info | 2.2-r2 | GPL-2.0-or-later | shared-mime-info | http://freedesktop.org/Software/shared-mime-info
+libjpeg-turbo | 2.1.4-r0 | BSD-3-Clause AND IJG AND Zlib | libjpeg-turbo | https://libjpeg-turbo.org/
+libwebp | 1.2.4-r3 | BSD-3-Clause | libwebp | https://developers.google.com/speed/webp
+zstd-libs | 1.5.5-r0 | BSD-3-Clause GPL-2.0-or-later | zstd | https://www.zstd.net/
+tiff | 4.4.0-r4 | libtiff | tiff | https://gitlab.com/libtiff/libtiff
+gdk-pixbuf | 2.42.12-r0 | LGPL-2.1-or-later | gdk-pixbuf | https://wiki.gnome.org/Projects/GdkPixbuf
+libxft | 2.3.7-r0 | MIT | libxft | http://xorg.freedesktop.org/
+fribidi | 1.0.12-r0 | LGPL-2.0-or-later | fribidi | https://github.com/fribidi/fribidi
+graphite2 | 1.3.14-r2 | LGPL-2.1-or-later OR MPL-1.1 | graphite2 | https://graphite.sil.org/
+harfbuzz | 5.3.1-r1 | MIT | harfbuzz | https://freedesktop.org/wiki/Software/HarfBuzz
+pango | 1.50.13-r0 | LGPL-2.1-or-later | pango | https://www.pango.org/
+librsvg | 2.55.1-r0 | LGPL-2.1-or-later | librsvg | https://wiki.gnome.org/Projects/LibRsvg
+adwaita-icon-theme | 43-r0 | LGPL-3.0-or-later OR CC-BY-SA-3.0 | adwaita-icon-theme | https://gitlab.gnome.org/GNOME/adwaita-icon-theme
+libice | 1.0.10-r1 | X11 | libice | http://xorg.freedesktop.org/
+libuuid | 2.38.1-r1 | BSD-3-Clause | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libsm | 1.2.3-r1 | MIT | libsm | https://xorg.freedesktop.org/
+libxt | 1.2.1-r0 | custom | libxt | http://xorg.freedesktop.org/
+libxmu | 1.1.4-r0 | MIT | libxmu | http://xorg.freedesktop.org/
+xauth | 1.1.2-r0 | custom | xauth | http://xorg.freedesktop.org/
+mcookie | 2.38.1-r1 | Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+xmodmap | 1.0.11-r0 | MIT | xmodmap | http://xorg.freedesktop.org/
+xrdb | 1.2.1-r1 | MIT | xrdb | http://xorg.freedesktop.org
+xinit | 1.4.1-r1 | MIT | xinit | http://xorg.freedesktop.org
+libgpg-error | 1.46-r1 | GPL-2.0-or-later LGPL-2.1-or-later | libgpg-error | https://www.gnupg.org/
+libgcrypt | 1.10.1-r0 | LGPL-2.1-or-later | libgcrypt | https://www.gnupg.org/
+linux-pam | 1.5.2-r1 | BSD-3-Clause | linux-pam | https://www.kernel.org/pub/linux/libs/pam
+xkeyboard-config | 2.37-r0 | MIT | xkeyboard-config | https://github.com/freedesktop/xkeyboard-config
+iso-codes | 4.12.0-r0 | LGPL-2.1-or-later | iso-codes | https://salsa.debian.org/iso-codes-team/iso-codes
+libxi | 1.8-r0 | MIT AND X11 | libxi | https://www.x.org
+libxkbfile | 1.1.3-r0 | MIT | libxkbfile | http://xorg.freedesktop.org/
+libxklavier | 5.4-r6 | LGPL-2.0-or-later | libxklavier | https://gswitchit.sourceforge.net/
+lightdm | 1.32.0-r1 | GPL-3.0-or-later | lightdm | https://www.freedesktop.org/wiki/Software/LightDM
+hicolor-icon-theme | 0.17-r2 | GPL-2.0-only | hicolor-icon-theme | https://www.freedesktop.org/wiki/Software/icon-theme/
+gtk-update-icon-cache | 3.24.43-r0 | LGPL-2.1-or-later | gtk+3.0 | https://www.gtk.org/
+libxcomposite | 0.4.5-r1 | custom | libxcomposite | http://xorg.freedesktop.org/
+libxfixes | 6.0.0-r0 | custom | libxfixes | http://xorg.freedesktop.org/
+libxcursor | 1.2.1-r1 | MIT | libxcursor | https://xorg.freedesktop.org/
+libxdamage | 1.1.5-r1 | MIT | libxdamage | http://xorg.freedesktop.org/
+libxinerama | 1.1.5-r0 | MIT | libxinerama | http://xorg.freedesktop.org/
+libxrandr | 1.5.3-r0 | MIT | libxrandr | http://xorg.freedesktop.org/
+libatk-1.0 | 2.46.0-r0 | LGPL-2.0-or-later | at-spi2-core | https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/
+libxtst | 1.2.4-r0 | custom | libxtst | https://wiki.freedesktop.org/xorg/
+at-spi2-core | 2.46.0-r0 | LGPL-2.0-or-later | at-spi2-core | https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/
+libatk-bridge-2.0 | 2.46.0-r0 | LGPL-2.0-or-later | at-spi2-core | https://www.freedesktop.org/wiki/Accessibility/AT-SPI2/
+avahi-libs | 0.8-r6 | LGPL-2.1-or-later | avahi | https://www.avahi.org/
+gmp | 6.2.1-r2 | LGPL-3.0-or-later OR GPL-2.0-or-later | gmp | https://gmplib.org/
+nettle | 3.8.1-r0 | LGPL-2.0-or-later | nettle | https://www.lysator.liu.se/~nisse/nettle/
+p11-kit | 0.24.1-r1 | BSD-3-Clause | p11-kit | https://p11-glue.freedesktop.org/
+libtasn1 | 4.19.0-r0 | LGPL-2.1-or-later | libtasn1 | https://www.gnu.org/software/gnutls/
+libunistring | 1.1-r0 | GPL-2.0-or-later OR LGPL-3.0-or-later | libunistring | https://www.gnu.org/software/libunistring/
+gnutls | 3.7.8-r3 | LGPL-2.1-or-later | gnutls | https://www.gnutls.org/
+cups-libs | 2.4.9-r0 | GPL-2.0-only | cups | https://github.com/OpenPrinting/cups/
+libepoxy | 1.5.10-r0 | MIT | libepoxy | https://github.com/anholt/libepoxy
+wayland-libs-client | 1.21.0-r1 | MIT | wayland | https://wayland.freedesktop.org
+wayland-libs-cursor | 1.21.0-r1 | MIT | wayland | https://wayland.freedesktop.org
+wayland-libs-egl | 1.21.0-r1 | MIT | wayland | https://wayland.freedesktop.org
+libxkbcommon | 1.4.1-r0 | MIT | libxkbcommon | https://www.xkbcommon.org/
+gtk+3.0 | 3.24.43-r0 | LGPL-2.1-or-later | gtk+3.0 | https://www.gtk.org/
+lightdm-gtk-greeter | 2.0.8-r2 | GPL-3.0-or-later | lightdm-gtk-greeter | https://launchpad.net/lightdm-gtk-greeter
+lightdm-openrc | 1.32.0-r1 | GPL-3.0-or-later | lightdm | https://www.freedesktop.org/wiki/Software/LightDM
+lddtree | 1.26-r3 | GPL-2.0 | lddtree | https://github.com/ncopa/lddtree
+kmod | 30-r1 | GPL-2.0-or-later | kmod | http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary
+mdev-conf | 4.3-r0 | MIT | mdev-conf | https://gitlab.alpinelinux.org/alpine/mdev-conf
+argon2-libs | 20190702-r2 | Apache-2.0 CC0-1.0 | argon2 | https://github.com/P-H-C/phc-winner-argon2
+device-mapper-libs | 2.03.17-r1 | GPL-2.0-only LGPL-2.1-only | lvm2 | https://sourceware.org/lvm2/
+json-c | 0.16-r2 | MIT | json-c | https://github.com/json-c/json-c/wiki
+cryptsetup-libs | 2.5.0-r2 | GPL-2.0-or-later WITH OpenSSL-Exception | cryptsetup | https://gitlab.com/cryptsetup/cryptsetup
+kmod-libs | 30-r1 | LGPL-2.1-or-later | kmod | http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary
+mkinitfs | 3.7.0-r1 | GPL-2.0-only | mkinitfs | https://gitlab.alpinelinux.org/alpine/mkinitfs
+linux-firmware-yamaha | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-yam | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-wfx | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-vxge | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-vicam | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ueagle-atm | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ttusb-budget | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-tigon | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ti-keystone | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ti-connectivity | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ti | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-tehuti | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-sxg | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-sun | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-slicoss | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-sb16 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtw89 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtw88 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtlwifi | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtl_nic | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtl_bt | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rtl8192e | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rsi | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-rockchip | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-radeon | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-r128 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-qlogic | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-qed | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ath10k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-qcom | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-qca | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ositech | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-nxp | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-nvidia | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-netronome | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-myricom | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-mwlwifi | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-mwl8k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-mrvl | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-moxa | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-microchip | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-meson | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-mellanox | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-mediatek | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-matrox | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-liquidio | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-libertas | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-korg | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-keyspan_pda | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-keyspan | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-kaweth | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-isci | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-intel | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-inside-secure | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-imx | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-i915 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-go7007 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ess | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ene-ub6250 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-emi62 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-emi26 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-edgeport | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-e100 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-dsp56k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-dpaa2 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-dabusb | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cypress | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cxgb4 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cxgb3 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cpia2 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cnm | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cis | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cirrus | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cavium | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-cadence | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-brcm | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-bnx2x | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-bnx2 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-av7110 | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-atusb | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-atmel | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ath9k_htc | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ath6k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ath11k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-ar3k | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-amphion | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-amdgpu | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-amd-ucode | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-amd | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-advansys | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-adaptec | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-acenic | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-3com | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware-other | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-firmware | 20221214-r4 | custom:multiple | linux-firmware | https://git.kernel.org/?p=linux/kernel/git/firmware/linux-firmware.git;a=summary
+linux-lts | 5.15.208-r0 | GPL-2.0 | linux-lts | https://www.kernel.org
+mesa | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+libstdc++ | 12.2.1_git20220924-r4 | GPL-2.0-or-later LGPL-2.1-or-later | gcc | https://gcc.gnu.org
+llvm15-libs | 15.0.7-r0 | Apache-2.0 | llvm15 | https://llvm.org/
+hwdata-pci | 0.364-r0 | GPL-2.0-or-later | hwdata | https://github.com/vcrhonek/hwdata
+libpciaccess | 0.17-r0 | X11 | libpciaccess | http://xorg.freedesktop.org/
+libdrm | 2.4.114-r0 | MIT | libdrm | https://dri.freedesktop.org/
+musl-fts | 1.2.7-r3 | BSD-3-Clause | musl-fts | https://github.com/void-linux/musl-fts/
+libelf | 0.187-r2 | GPL-3.0-or-later AND (GPL-2.0-or-later OR LGPL-3.0-or-later) | elfutils | http://elfutils.org/
+mesa-glapi | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+mesa-dri-gallium | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+ifupdown-ng | 0.12.1-r1 | ISC | ifupdown-ng | https://github.com/ifupdown-ng/ifupdown-ng
+libcap2 | 2.66-r1 | BSD-3-Clause OR GPL-2.0-only | libcap | https://sites.google.com/site/fullycapable/
+openrc | 0.45.2-r7 | BSD-2-Clause | openrc | https://github.com/OpenRC/openrc
+kmod-openrc | 30-r1 | GPL-2.0-or-later | kmod | http://git.kernel.org/?p=utils/kernel/kmod/kmod.git;a=summary
+dbus-openrc | 1.14.8-r0 | AFL-2.1 OR GPL-2.0-or-later | dbus | https://www.freedesktop.org/Software/dbus
+libxfce4util | 4.16.0-r2 | GPL-2.0-only | libxfce4util | https://xfce.org/
+exo-libs | 4.16.4-r0 | GPL-2.0-or-later AND LGPL-2.1-or-later | exo | http://www.os-cillation.com/article.php?sid=40
+libgtop | 2.40.0-r1 | LGPL-2.1-or-later | libgtop | https://www.gnome.org/
+xcb-util | 0.4.0-r3 | MIT | xcb-util | https://xcb.freedesktop.org/
+startup-notification | 0.12-r4 | LGPL-2.0-or-later | startup-notification | https://www.freedesktop.org/wiki/Software/startup-notification
+xfconf | 4.16.0-r1 | GPL-2.0-only | xfconf | https://xfce.org/
+libxfce4ui | 4.16.1-r1 | GPL-2.0-only | libxfce4ui | https://xfce.org/
+exo | 4.16.4-r0 | GPL-2.0-or-later AND LGPL-2.1-or-later | exo | http://www.os-cillation.com/article.php?sid=40
+garcon | 4.16.1-r1 | GPL-2.0-or-later | garcon | https://xfce.org/
+desktop-file-utils | 0.26-r1 | GPL-2.0-or-later | desktop-file-utils | http://www.freedesktop.org/wiki/Software/desktop-file-utils
+libexif | 0.6.24-r0 | LGPL-2.0-or-later | libexif | https://sourceforge.net/projects/libexif
+eudev-libs | 3.2.11-r4 | GPL-2.0-only | eudev | https://github.com/eudev-project/eudev
+libgudev | 237-r1 | LGPL-2.1-or-later | libgudev | https://wiki.gnome.org/Projects/libgudev
+libnotify | 0.8.1-r1 | LGPL-2.1-or-later | libnotify | https://gitlab.gnome.org/GNOME/libnotify
+pcre | 8.45-r2 | BSD-3-Clause | pcre | https://www.pcre.org/
+libxres | 1.2.1-r0 | custom | libxres | http://xorg.freedesktop.org
+libwnck3 | 43.0-r1 | LGPL-2.0-or-later | libwnck3 | https://gitlab.gnome.org/GNOME/libwnck
+xfce4-panel | 4.16.5-r0 | GPL-2.0-or-later AND LGPL-2.1-or-later | xfce4-panel | https://xfce.org/
+thunar | 4.16.11-r0 | GPL-2.0-or-later LGPL-2.0-only | thunar | https://docs.xfce.org/xfce/thunar/start
+thunar-volman | 4.16.0-r1 | GPL-2.0-or-later | thunar-volman | https://goodies.xfce.org/projects/thunar-plugins/thunar-volman
+ca-certificates | 20240226-r0 | MPL-2.0 AND MIT | ca-certificates | https://www.mozilla.org/en-US/about/governance/policies/security-group/certs/
+nghttp2-libs | 1.51.0-r2 | MIT | nghttp2 | https://nghttp2.org
+libcurl | 8.9.0-r0 | curl | curl | https://curl.se/
+sdl2 | 2.26.5-r0 | Zlib | sdl2 | https://www.libsdl.org
+aom-libs | 3.5.0-r0 | BSD-2-Clause AND custom | aom | https://aomedia.org/
+alsa-lib | 1.2.8-r0 | LGPL-2.1-or-later | alsa-lib | https://alsa-project.org/
+libass | 0.16.0-r1 | ISC | libass | https://github.com/libass/libass
+libdav1d | 1.0.0-r2 | BSD-2-Clause | dav1d | https://code.videolan.org/videolan/dav1d
+ncurses-terminfo-base | 6.3_p20221119-r1 | MIT | ncurses | https://invisible-island.net/ncurses/
+ncurses-libs | 6.3_p20221119-r1 | MIT | ncurses | https://invisible-island.net/ncurses/
+lame | 3.100-r2 | LGPL-2.0-or-later | lame | https://lame.sourceforge.net/
+opus | 1.3.1-r1 | BSD-3-Clause | opus | https://www.opus-codec.org/
+libasyncns | 0.8-r1 | LGPL-2.0-or-later | libasyncns | http://0pointer.de/lennart/projects/libasyncns/
+libltdl | 2.4.7-r1 | LGPL-2.0-or-later AND GPL-2.0-or-later | libtool | https://www.gnu.org/software/libtool
+orc | 0.4.39-r0 | BSD-2-Clause | orc | https://gstreamer.freedesktop.org/modules/orc.html
+libogg | 1.3.5-r2 | BSD-3-Clause | libogg | https://xiph.org/ogg/
+flac-libs | 1.4.2-r0 | custom:Xiph LGPL GPL FDL | flac | https://xiph.org/flac/
+libvorbis | 1.3.7-r0 | BSD-3-Clause | libvorbis | https://xiph.org/vorbis
+libsndfile | 1.1.0-r2 | LGPL-2.0-or-later | libsndfile | https://libsndfile.github.io/libsndfile/
+libgomp | 12.2.1_git20220924-r4 | GPL-2.0-or-later LGPL-2.1-or-later | gcc | https://gcc.gnu.org
+soxr | 0.1.3-r3 | LGPL-2.1-or-later | soxr | https://sourceforge.net/projects/soxr
+speexdsp | 1.2.1-r0 | BSD-3-Clause | speexdsp | https://www.speex.org/
+tdb-libs | 1.4.6-r0 | LGPL-3.0-or-later | tdb | https://tdb.samba.org/
+libpulse | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+cjson | 1.7.17-r0 | MIT | cjson | https://github.com/DaveGamble/cJSON
+mbedtls | 2.28.9-r0 | Apache-2.0 | mbedtls | https://tls.mbed.org/
+librist | 0.2.7-r0 | BSD-2-Clause | librist | https://www.rist.tv/
+libsrt | 1.5.1-r0 | MPL-2.0 | libsrt | https://www.srtalliance.org/
+libssh | 0.10.5-r0 | LGPL-2.1-or-later BSD-2-Clause | libssh | https://www.libssh.org/
+libtheora | 1.1.1-r16 | BSD-3-Clause | libtheora | https://www.xiph.org
+v4l-utils-libs | 1.22.1-r2 | LGPL-2.0-or-later | v4l-utils | https://linuxtv.org/
+libva | 2.16.0-r0 | MIT | libva | https://01.org/linuxmedia
+libvdpau | 1.5-r0 | MIT | libvdpau | https://gitlab.freedesktop.org/vdpau/libvdpau
+vidstab | 1.1.0-r2 | GPL-2.0-or-later | vidstab | http://public.hronopik.de/vid.stab/
+libvpx | 1.12.0-r2 | BSD-3-Clause | libvpx | https://www.webmproject.org/
+x264-libs | 0.164_git20220602-r0 | GPL-2.0-or-later | x264 | https://www.videolan.org/developers/x264.html
+numactl | 2.0.16-r1 | LGPL-2.1-only | numactl | https://github.com/numactl/numactl
+x265-libs | 3.5-r3 | GPL-2.0-or-later | x265 | https://www.videolan.org/developers/x265.html
+xvidcore | 1.3.7-r1 | GPL-2.0-or-later | xvidcore | https://www.xvid.com/
+libsodium | 1.0.18-r2 | ISC | libsodium | https://github.com/jedisct1/libsodium
+libzmq | 4.3.4-r1 | LGPL-3.0-or-later with exceptions | zeromq | https://zeromq.org/
+ffmpeg-libs | 5.1.4-r0 | GPL-2.0-or-later AND LGPL-2.1-or-later | ffmpeg | https://ffmpeg.org/
+ffmpegthumbnailer | 2.2.2-r5 | GPL-2.0-or-later | ffmpegthumbnailer | https://github.com/dirkvdb/ffmpegthumbnailer
+libacl | 2.3.1-r1 | LGPL-2.1-or-later AND GPL-2.0-or-later | acl | https://savannah.nongnu.org/projects/acl
+lz4-libs | 1.9.4-r1 | BSD-2-Clause GPL-2.0-only | lz4 | https://github.com/lz4/lz4
+libarchive | 3.7.7-r0 | BSD-2-Clause AND BSD-3-Clause AND Public-Domain | libarchive | https://libarchive.org/
+bubblewrap | 0.7.0-r0 | LGPL-2.0-or-later | bubblewrap | https://github.com/containers/bubblewrap
+xdg-dbus-proxy | 0.1.4-r0 | LGPL-2.1-or-later | xdg-dbus-proxy | https://github.com/flatpak/xdg-dbus-proxy/
+gcr-base | 3.41.1-r1 | LGPL-2.0-or-later | gcr | https://wiki.gnome.org/Projects/CryptoGlue
+gnome-keyring | 42.1-r0 | GPL-2.0-only LGPL-2.0-only | gnome-keyring | https://wiki.gnome.org//Projects/GnomeKeyring
+wayland-libs-server | 1.21.0-r1 | MIT | wayland | https://wayland.freedesktop.org
+mesa-gbm | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+libxshmfence | 1.3.1-r0 | MIT | libxshmfence | https://www.x.org/
+mesa-egl | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+libxxf86vm | 1.1.5-r0 | custom | libxxf86vm | http://xorg.freedesktop.org/
+mesa-gl | 22.2.5-r1 | MIT SGI-B-2.0 BSL-1.0 | mesa | https://www.mesa3d.org
+libwpe | 1.14.0-r0 | BSD-2-Clause | libwpe | https://wpewebkit.org/
+libwpebackend-fdo | 1.14.2-r0 | BSD-2-Clause | libwpebackend-fdo | https://wpewebkit.org/
+aspell-libs | 0.60.8-r2 | LGPL-2.0-or-later | aspell | http://aspell.net/
+icu-data-en | 72.1-r1 | MIT ICU Unicode-TOU | icu | https://icu.unicode.org/
+icu-libs | 72.1-r1 | MIT ICU Unicode-TOU | icu | https://icu.unicode.org/
+nuspell-libs | 5.1.2-r1 | LGPL-3.0-or-later | nuspell | https://nuspell.github.io/
+enchant2 | 2.3.3-r1 | LGPL-2.1-or-later | enchant2 | https://abiword.github.io/enchant/
+libxv | 1.0.11-r3 | custom | libxv | http://xorg.freedesktop.org/
+cdparanoia-libs | 10.2-r11 | LGPL-2.0-or-later | cdparanoia | https://www.xiph.org/paranoia
+graphene | 1.10.8-r1 | MIT | graphene | http://ebassi.github.io/graphene/
+gstreamer | 1.20.6-r0 | LGPL-2.0-or-later | gstreamer | https://gstreamer.freedesktop.org
+gst-plugins-base | 1.20.6-r0 | GPL-2.0-or-later LGPL-2.0-or-later | gst-plugins-base | https://gstreamer.freedesktop.org
+harfbuzz-icu | 5.3.1-r1 | MIT | harfbuzz | https://freedesktop.org/wiki/Software/HarfBuzz
+hyphen | 2.8.8-r2 | GPL-2.0-or-later LGPL-2.0-or-later MPL-1.1 | hyphen | https://hunspell.sourceforge.net/
+lcms2 | 2.14-r0 | MIT GPL-3.0-only | lcms2 | https://www.littlecms.com
+libevdev | 1.13.0-r0 | MIT | libevdev | https://www.freedesktop.org/wiki/Software/libevdev
+libmanette | 0.2.6-r2 | LGPL-2.1-or-later | libmanette | https://gnome.pages.gitlab.gnome.org/libmanette/
+openjpeg | 2.5.0-r0 | BSD-2-Clause-NetBSD | openjpeg | https://www.openjpeg.org/
+libseccomp | 2.5.4-r0 | LGPL-2.1-or-later | libseccomp | https://github.com/seccomp/libseccomp
+libsecret | 0.20.5-r0 | LGPL-2.0-or-later | libsecret | https://wiki.gnome.org/Projects/Libsecret
+gsettings-desktop-schemas | 43.0-r0 | LGPL-2.0-or-later | gsettings-desktop-schemas | https://gitlab.gnome.org/GNOME/gsettings-desktop-schemas
+libproxy | 0.4.18-r1 | LGPL-2.0-or-later | libproxy | https://github.com/libproxy/libproxy
+glib-networking | 2.74.0-r2 | LGPL-2.0-or-later | glib-networking | https://gitlab.gnome.org/GNOME/glib-networking
+libidn2 | 2.3.4-r0 | GPL-2.0-or-later AND LGPL-3.0-or-later | libidn2 | https://www.gnu.org/software/libidn#libidn2
+libpsl | 0.21.1-r1 | MIT | libpsl | https://rockdaboot.github.io/libpsl
+sqlite-libs | 3.40.1-r1 | blessing | sqlite | https://www.sqlite.org/
+libsoup3 | 3.2.2-r0 | LGPL-2.0-or-later | libsoup3 | https://wiki.gnome.org/Projects/libsoup
+libwoff2common | 1.0.2-r2 | GPL-3.0-or-later | woff2 | https://github.com/google/woff2
+libwoff2enc | 1.0.2-r2 | GPL-3.0-or-later | woff2 | https://github.com/google/woff2
+libxslt | 1.1.37-r1 | custom | libxslt | http://xmlsoft.org/XSLT/
+webkit2gtk-4.1 | 2.38.6-r0 | LGPL-2.0-or-later AND BSD-2-Clause | webkit2gtk-4.1 | https://webkitgtk.org/
+libgepub | 0.7.0-r0 | LGPL-2.1-or-later | libgepub | https://gitlab.gnome.org/GNOME/libgepub
+libgsf | 1.14.50-r0 | LGPL-2.1-only | libgsf | https://gitlab.gnome.org/GNOME/libgsf
+poppler | 22.11.0-r0 | GPL-2.0-or-later | poppler | https://poppler.freedesktop.org/
+poppler-glib | 22.11.0-r0 | GPL-2.0-or-later | poppler | https://poppler.freedesktop.org/
+tumbler | 4.16.1-r1 | GPL-2.0-or-later | tumbler | http://git.xfce.org/xfce/tumbler
+xfce4-appfinder | 4.16.1-r1 | GPL-2.0-or-later | xfce4-appfinder | https://xfce.org/
+polkit-common | 122-r0 | GPL-2.0-or-later | polkit | https://www.freedesktop.org/wiki/Software/polkit/
+duktape | 2.7.0-r0 | MIT | duktape | https://duktape.org
+polkit-openrc | 122-r0 | GPL-2.0-or-later | polkit | https://www.freedesktop.org/wiki/Software/polkit/
+upower | 1.90.0-r2 | GPL-2.0-or-later | upower | https://upower.freedesktop.org
+xfce4-power-manager | 4.16.0-r1 | GPL-2.0-or-later | xfce4-power-manager | https://goodies.xfce.org/projects/applications/xfce4-power-manager
+iceauth | 1.0.9-r0 | MIT | iceauth | http://xorg.freedesktop.org
+dbus-x11 | 1.14.8-r0 | AFL-2.1 OR GPL-2.0-or-later | dbus | https://www.freedesktop.org/Software/dbus
+libproc | 3.3.17-r3 | GPL-2.0-or-later AND LGPL-2.1-or-later | procps | https://gitlab.com/procps-ng/procps
+procps | 3.3.17-r3 | GPL-2.0-or-later AND LGPL-2.1-or-later | procps | https://gitlab.com/procps-ng/procps
+xfce4-session | 4.16.0-r1 | GPL-2.0-or-later | xfce4-session | https://xfce.org/
+xfce4-settings | 4.16.5-r0 | GPL-2.0-only | xfce4-settings | https://xfce.org/
+xfdesktop | 4.16.1-r0 | GPL-2.0-or-later | xfdesktop | https://xfce.org/
+libxpresent | 1.0.1-r0 | MIT | libxpresent | http://xorg.freedesktop.org/
+xfwm4 | 4.16.1-r1 | GPL-2.0-or-later | xfwm4 | https://xfce.org/
+xfce4 | 4.16-r1 | GPL | xfce4 | https://xfce.org
+vte3 | 0.70.2-r0 | LGPL-2.0-or-later | vte3 | https://gitlab.gnome.org/GNOME/vte
+xfce4-terminal | 1.0.4-r0 | GPL-2.0-or-later | xfce4-terminal | https://docs.xfce.org/apps/xfce4-terminal/start
+font-alias | 1.0.4-r0 | MIT | font-alias | https://xorg.freedesktop.org/
+util-macros | 1.19.3-r0 | MIT | util-macros | https://xorg.freedesktop.org
+font-cursor-misc | 1.0.3-r3 | custom | font-cursor-misc | http://xorg.freedesktop.org/
+font-misc-misc | 1.1.2-r3 | custom | font-misc-misc | http://xorg.freedesktop.org/
+xkbcomp | 1.4.7-r0 | MIT | xkbcomp | https://xorg.freedesktop.org
+xorg-server-common | 21.1.8-r0 | MIT | xorg-server | https://www.x.org/wiki
+libxfont2 | 2.0.6-r0 | MIT | libxfont2 | https://www.x.org
+libxcvt | 0.1.2-r0 | custom | libxcvt | https://gitlab.freedesktop.org/xorg/lib/libxcvt
+xorg-server | 21.1.8-r0 | MIT | xorg-server | https://www.x.org/wiki
+mtdev | 1.1.6-r1 | MIT | mtdev | http://bitmath.org/code/mtdev/
+libinput-libs | 1.22.1-r0 | MIT | libinput | https://www.freedesktop.org/wiki/Software/libinput
+libinput | 1.22.1-r0 | MIT | libinput | https://www.freedesktop.org/wiki/Software/libinput
+xf86-input-libinput | 1.2.1-r0 | MIT | xf86-input-libinput | https://xorg.freedesktop.org
+udev-init-scripts | 35-r1 | GPL-2.0-only | udev-init-scripts | https://gitweb.gentoo.org/repo/gentoo.git/tree/sys-fs/udev-init-scripts
+eudev | 3.2.11-r4 | GPL-2.0-only | eudev | https://github.com/eudev-project/eudev
+udev-init-scripts-openrc | 35-r1 | GPL-2.0-only | udev-init-scripts | https://gitweb.gentoo.org/repo/gentoo.git/tree/sys-fs/udev-init-scripts
+eudev-openrc | 3.2.11-r4 | GPL-2.0-only | eudev | https://github.com/eudev-project/eudev
+garcon-lang | 4.16.1-r1 | GPL-2.0-or-later | garcon | https://xfce.org/
+libxfce4ui-lang | 4.16.1-r1 | GPL-2.0-only | libxfce4ui | https://xfce.org/
+libxfce4util-lang | 4.16.0-r2 | GPL-2.0-only | libxfce4util | https://xfce.org/
+lightdm-gtk-greeter-lang | 2.0.8-r2 | GPL-3.0-or-later | lightdm-gtk-greeter | https://launchpad.net/lightdm-gtk-greeter
+lightdm-lang | 1.32.0-r1 | GPL-3.0-or-later | lightdm | https://www.freedesktop.org/wiki/Software/LightDM
+musl-locales | 0.1.0-r0 | LGPL-3.0-only | musl-locales | https://git.adelielinux.org/adelie/musl-locales/-/wikis/home
+musl-locales-lang | 0.1.0-r0 | MIT | musl-locales | https://git.adelielinux.org/adelie/musl-locales/-/wikis/home
+thunar-lang | 4.16.11-r0 | GPL-2.0-or-later LGPL-2.0-only | thunar | https://docs.xfce.org/xfce/thunar/start
+thunar-volman-lang | 4.16.0-r1 | GPL-2.0-or-later | thunar-volman | https://goodies.xfce.org/projects/thunar-plugins/thunar-volman
+tumbler-lang | 4.16.1-r1 | GPL-2.0-or-later | tumbler | http://git.xfce.org/xfce/tumbler
+tzdata | 2024a-r0 | Public-Domain | tzdata | https://www.iana.org/time-zones
+xfce4-appfinder-lang | 4.16.1-r1 | GPL-2.0-or-later | xfce4-appfinder | https://xfce.org/
+xfce4-panel-lang | 4.16.5-r0 | GPL-2.0-or-later AND LGPL-2.1-or-later | xfce4-panel | https://xfce.org/
+xfce4-power-manager-lang | 4.16.0-r1 | GPL-2.0-or-later | xfce4-power-manager | https://goodies.xfce.org/projects/applications/xfce4-power-manager
+keybinder3 | 0.3.2-r3 | MIT | keybinder3 | https://github.com/kupferlauncher/keybinder
+libpulse-mainloop-glib | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+xfce4-pulseaudio-plugin | 0.4.5-r0 | GPL-2.0-or-later | xfce4-pulseaudio-plugin | https://docs.xfce.org/panel-plugins/xfce4-pulseaudio-plugin
+xfce4-pulseaudio-plugin-lang | 0.4.5-r0 | GPL-2.0-or-later | xfce4-pulseaudio-plugin | https://docs.xfce.org/panel-plugins/xfce4-pulseaudio-plugin
+xfce4-session-lang | 4.16.0-r1 | GPL-2.0-or-later | xfce4-session | https://xfce.org/
+xfce4-settings-lang | 4.16.5-r0 | GPL-2.0-only | xfce4-settings | https://xfce.org/
+xfce4-terminal-lang | 1.0.4-r0 | GPL-2.0-or-later | xfce4-terminal | https://docs.xfce.org/apps/xfce4-terminal/start
+xfce4-whiskermenu-plugin | 2.7.1-r0 | GPL-2.0-or-later | xfce4-whiskermenu-plugin | https://goodies.xfce.org/projects/panel-plugins/xfce4-whiskermenu-plugin
+xfce4-whiskermenu-plugin-lang | 2.7.1-r0 | GPL-2.0-or-later | xfce4-whiskermenu-plugin | https://goodies.xfce.org/projects/panel-plugins/xfce4-whiskermenu-plugin
+xfce4-xkb-plugin | 0.8.3-r0 | custom | xfce4-xkb-plugin | http://goodies.xfce.org/projects/panel-plugins/xfce4-xkb-plugin
+xfce4-xkb-plugin-lang | 0.8.3-r0 | custom | xfce4-xkb-plugin | http://goodies.xfce.org/projects/panel-plugins/xfce4-xkb-plugin
+xfdesktop-lang | 4.16.1-r0 | GPL-2.0-or-later | xfdesktop | https://xfce.org/
+xfwm4-lang | 4.16.1-r1 | GPL-2.0-or-later | xfwm4 | https://xfce.org/
+xrandr | 1.5.1-r1 | MIT | xrandr | https://www.x.org/wiki/
+libbluray | 1.3.3-r0 | LGPL-2.1-or-later | libbluray | https://www.videolan.org/developers/libbluray.html
+udisks2-libs | 2.9.4-r1 | GPL-2.0-or-later | udisks2 | https://www.freedesktop.org/wiki/Software/udisks/
+gvfs | 1.50.3-r0 | LGPL-2.0-or-later | gvfs | https://wiki.gnome.org/Projects/gvfs
+fuse3-libs | 3.12.0-r0 | GPL-2.0-only LGPL-2.1-only | fuse3 | https://github.com/libfuse/libfuse
+gvfs-fuse | 1.50.3-r0 | LGPL-2.0-or-later | gvfs | https://wiki.gnome.org/Projects/gvfs
+gvfs-lang | 1.50.3-r0 | LGPL-2.0-or-later | gvfs | https://wiki.gnome.org/Projects/gvfs
+libatasmart | 0.19-r2 | LGPL-2.1-or-later | libatasmart | http://0pointer.de/blog/projects/being-smart.html
+mpfr4 | 4.1.0-r0 | LGPL-3.0-or-later | mpfr4 | https://www.mpfr.org/
+libbytesize | 2.7-r1 | LGPL-2.1-or-later | libbytesize | https://github.com/storaged-project/libbytesize
+device-mapper-event-libs | 2.03.17-r1 | GPL-2.0-only LGPL-2.1-only | lvm2 | https://sourceware.org/lvm2/
+dmraid | 1.0.0_rc16-r1 | GPL-2.0-only LGPL-2.1-only | dmraid | https://people.redhat.com/~heinzm/sw/dmraid/
+ndctl-libs | 74-r0 | GPL-2.0-only AND LGPL-2.1-only | ndctl | https://github.com/pmem/ndctl
+nspr | 4.35-r0 | MPL-2.0 | nspr | https://www.mozilla.org/projects/nspr/
+nss | 3.85-r1 | MPL-2.0 | nss | https://developer.mozilla.org/docs/Mozilla/Projects/NSS
+readline | 8.2.0-r0 | GPL-2.0-or-later | readline | https://tiswww.cwru.edu/php/chet/readline/rltop.html
+parted | 3.5-r0 | GPL-3.0-or-later | parted | https://www.gnu.org/software/parted/parted.html
+libassuan | 2.5.6-r0 | LGPL-2.1-or-later | libassuan | https://www.gnupg.org/software/libassuan/index.html
+pinentry | 1.2.1-r0 | GPL-2.0-or-later | pinentry | https://www.gnupg.org/aegypten2/
+gnupg-gpgconf | 2.2.40-r0 | GPL-3.0-or-later | gnupg | https://www.gnupg.org/
+gpg | 2.2.40-r0 | GPL-3.0-or-later | gnupg | https://www.gnupg.org/
+npth | 1.6-r2 | LGPL-3.0-or-later or GPL-2.0-or-later or (LGPL-3.0-or-later and GPL-2.0-or-later) | npth | https://gnupg.org/related_software/npth/
+gpg-agent | 2.2.40-r0 | GPL-3.0-or-later | gnupg | https://www.gnupg.org/
+libksba | 1.6.4-r0 | GPL-2.0-or-later OR GPL-3.0-or-later | libksba | https://www.gnupg.org/software/libksba/index.html
+gpgsm | 2.2.40-r0 | GPL-3.0-or-later | gnupg | https://www.gnupg.org/
+gpgme | 1.18.0-r0 | LGPL-2.1-or-later GPL-3.0-or-later | gpgme | https://www.gnupg.org/related_software/gpgme/
+volume_key | 0.3.12-r3 | GPL-2.0-or-later | volume_key | https://pagure.io/volume_key
+yaml | 0.2.5-r0 | MIT | yaml | https://pyyaml.org/wiki/LibYAML
+libblockdev | 2.28-r0 | LGPL-2.1-or-later | libblockdev | https://github.com/storaged-project/libblockdev
+udisks2 | 2.9.4-r1 | GPL-2.0-or-later | udisks2 | https://www.freedesktop.org/wiki/Software/udisks/
+dialog | 1.3.20220728-r0 | LGPL-2.1-only | dialog | https://invisible-island.net/dialog/dialog.html
+alsa-ucm-conf | 1.2.8-r1 | BSD-3-Clause | alsa-ucm-conf | https://alsa-project.org
+fftw-single-libs | 3.3.10-r1 | GPL-2.0-or-later | fftw | http://www.fftw.org/
+alsa-utils | 1.2.8-r0 | GPL-2.0-or-later | alsa-utils | https://alsa-project.org/
+sound-theme-freedesktop | 0.8-r0 | CC-BY-SA-3.0 AND GPL-2.0-or-later AND GPL-2.0-only AND CC-BY-3.0 | sound-theme-freedesktop | https://www.freedesktop.org/wiki/Specifications/sound-theme-spec/
+libcanberra | 0.30-r9 | LGPL-2.1-or-later | libcanberra | http://0pointer.de/lennart/projects/libcanberra/
+libcanberra-alsa | 0.30-r9 | LGPL-2.1-or-later | libcanberra | http://0pointer.de/lennart/projects/libcanberra/
+libcanberra-gtk3 | 0.30-r9 | LGPL-2.1-or-later | libcanberra | http://0pointer.de/lennart/projects/libcanberra/
+alsa-utils-openrc | 1.2.8-r0 | GPL-2.0-or-later | alsa-utils | https://alsa-project.org/
+libcanberra-gstreamer | 0.30-r9 | LGPL-2.1-or-later | libcanberra | http://0pointer.de/lennart/projects/libcanberra/
+webrtc-audio-processing | 0.3.1-r6 | custom | webrtc-audio-processing | https://freedesktop.org/software/pulseaudio/webrtc-audio-processing/
+pulseaudio | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+pulseaudio-alsa | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+pulseaudio-openrc | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+libcanberra-pulse | 0.30-r9 | LGPL-2.1-or-later | libcanberra | http://0pointer.de/lennart/projects/libcanberra/
+libsigc++ | 2.10.8-r0 | LGPL-3.0-or-later | libsigc++ | https://github.com/libsigcplusplus/libsigcplusplus
+glibmm | 2.66.5-r0 | LGPL-2.1-or-later | glibmm | https://www.gtkmm.org/
+atkmm | 2.28.3-r0 | LGPL-2.0-or-later | atkmm | https://www.gtkmm.org/en/
+cairomm | 1.14.4-r0 | LGPL-2.0-or-later AND MPL-1.1 | cairomm | https://www.cairographics.org
+pangomm | 2.46.3-r0 | LGPL-2.1-or-later AND GPL-2.0-or-later | pangomm | https://www.gtkmm.org/
+gtkmm3 | 3.24.7-r0 | LGPL-2.1-or-later | gtkmm3 | https://www.gtkmm.org/
+json-glib | 1.6.6-r1 | LGPL-2.1-or-later | json-glib | https://wiki.gnome.org/Projects/JsonGlib
+pavucontrol | 5.0-r1 | GPL-2.0-or-later | pavucontrol | https://freedesktop.org/software/pulseaudio/pavucontrol/
+pulseaudio-utils | 16.1-r6 | LGPL-2.1-or-later | pulseaudio | https://www.freedesktop.org/wiki/Software/PulseAudio/
+shadow | 4.13-r0 | BSD-3-Clause | shadow | https://github.com/shadow-maint/shadow
+elogind | 246.10-r5 | GPL-2.0-or-later LGPL-2.1-or-later | elogind | https://github.com/elogind/elogind
+libelogind | 246.10-r5 | GPL-2.0-or-later LGPL-2.1-or-later | elogind | https://github.com/elogind/elogind
+polkit-elogind-libs | 122-r0 | GPL-2.0-or-later | polkit | https://www.freedesktop.org/wiki/Software/polkit/
+elogind-openrc | 246.10-r5 | GPL-2.0-or-later LGPL-2.1-or-later | elogind | https://github.com/elogind/elogind
+polkit-elogind | 122-r0 | GPL-2.0-or-later | polkit | https://www.freedesktop.org/wiki/Software/polkit/
+util-linux | 2.38.1-r1 | GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-only AND LGPL-2.1-or-later AND LGPL-1.0-only AND BSD-1-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND MIT AND Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libfdisk | 2.38.1-r1 | LGPL-2.1-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libsmartcols | 2.38.1-r1 | LGPL-2.1-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+util-linux-misc | 2.38.1-r1 | GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-only AND LGPL-2.1-or-later AND LGPL-1.0-only AND BSD-1-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND MIT AND Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libeconf | 0.4.7-r0 | MIT | libeconf | https://github.com/openSUSE/libeconf
+runuser | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+mount | 2.38.1-r1 | GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-only AND LGPL-2.1-or-later AND LGPL-1.0-only AND BSD-1-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND MIT AND Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+losetup | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+hexdump | 2.38.1-r1 | BSD-4-Clause-UC | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+uuidgen | 2.38.1-r1 | GPL-1.0-only | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+blkid | 2.38.1-r1 | LGPL-1.0-only | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+sfdisk | 2.38.1-r1 | GPL-1.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+agetty | 2.38.1-r1 | Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+agetty-openrc | 0.45.2-r7 | BSD-2-Clause | openrc | https://github.com/OpenRC/openrc
+wipefs | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+cfdisk | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+umount | 2.38.1-r1 | GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-only AND LGPL-2.1-or-later AND LGPL-1.0-only AND BSD-1-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND MIT AND Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+util-linux-openrc | 2.38.1-r1 | GPL-3.0-or-later AND GPL-2.0-or-later AND GPL-2.0-only AND GPL-1.0-only AND LGPL-2.1-or-later AND LGPL-1.0-only AND BSD-1-Clause AND BSD-3-Clause AND BSD-4-Clause-UC AND MIT AND Public-Domain | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+flock | 2.38.1-r1 | MIT | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+lsblk | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libcap-ng | 0.8.3-r1 | GPL-2.0-or-later LGPL-2.1-or-later | libcap-ng | https://people.redhat.com/sgrubb/libcap-ng/index.html
+setpriv | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+logger | 2.38.1-r1 | BSD-4-Clause-UC | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+partx | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+fstrim | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+findmnt | 2.38.1-r1 | GPL-2.0-or-later | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+musl | 1.2.3-r6 | MIT | musl | https://musl.libc.org/
+libcom_err | 1.46.6-r0 | GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT | e2fsprogs | https://e2fsprogs.sourceforge.net/
+e2fsprogs-libs | 1.46.6-r0 | GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT | e2fsprogs | https://e2fsprogs.sourceforge.net/
+e2fsprogs | 1.46.6-r0 | GPL-2.0-or-later AND LGPL-2.0-or-later AND BSD-3-Clause AND MIT | e2fsprogs | https://e2fsprogs.sourceforge.net/
+grub | 2.06-r8 | GPL-3.0-or-later | grub | https://www.gnu.org/software/grub/
+grub-bios | 2.06-r8 | GPL-3.0-or-later | grub | https://www.gnu.org/software/grub/
+xfce-polkit | 0.3-r1 | GPL-2.0-only | xfce-polkit | https://github.com/ncopa/xfce-polkit
+xf86-video-fbdev | 0.5.0-r3 | MIT | xf86-video-fbdev | https://www.x.org
+libxvmc | 1.0.13-r0 | MIT | libxvmc | http://xorg.freedesktop.org/
+xf86-video-intel | 2.99.917_git20210115-r2 | MIT | xf86-video-intel | https://xorg.freedesktop.org
+xf86-video-vesa | 2.5.0-r1 | MIT | xf86-video-vesa | https://xorg.freedesktop.org/wiki/
+libva-intel-driver | 2.4.1-r0 | MIT | libva-intel-driver | https://freedesktop.org/wiki/Software/vaapi
+linuxconsoletools | 1.8.1-r0 | GPL-2.0-or-later | linuxconsoletools | https://sourceforge.net/projects/linuxconsole/
+xf86-input-evdev | 2.10.6-r1 | MIT | xf86-input-evdev | https://xorg.freedesktop.org
+xinput | 1.6.3-r1 | MIT | xinput | http://xorg.freedesktop.org/
+xinput_calibrator | 0.7.5-r0 | MIT | xinput_calibrator | http://www.freedesktop.org/wiki/Software/xinput_calibrator
+util-linux-login | 2.38.1-r1 | GPL-2.0-or-later AND BSD-1-Clause | util-linux | https://git.kernel.org/cgit/utils/util-linux/util-linux.git
+libnl3 | 3.7.0-r0 | LGPL-2.1-or-later | libnl3 | http://www.infradead.org/~tgr/libnl/
+iw | 5.19-r0 | ISC | iw | https://wireless.kernel.org/en/users/Documentation/iw
+libnm | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+networkmanager-common | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+libmnl | 1.0.5-r0 | LGPL-2.1-or-later | libmnl | https://www.netfilter.org/projects/libmnl/
+libnftnl | 1.2.4-r0 | GPL-2.0-or-later | libnftnl | https://netfilter.org/projects/libnftnl
+iptables | 1.8.8-r2 | GPL-2.0-or-later | iptables | https://www.netfilter.org/projects/iptables/index.html
+libndp | 1.8-r1 | LGPL-2.1-or-later | libndp | http://libndp.org
+networkmanager | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+wireless-regdb | 2022.08.12-r0 | ISC | wireless-regdb | https://wireless.wiki.kernel.org/en/developers/regulatory/wireless-regdb
+networkmanager-wifi | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+iptables-openrc | 1.8.8-r2 | GPL-2.0-or-later | iptables | https://www.netfilter.org/projects/iptables/index.html
+networkmanager-openrc | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+pcsc-lite-libs | 1.9.9-r0 | BSD-3-Clause AND BSD-2-Clause AND ISC | pcsc-lite | https://pcsclite.apdu.fr/
+wpa_supplicant | 2.10-r4 | BSD-3-Clause | wpa_supplicant | https://w1.fi/wpa_supplicant/
+wpa_supplicant-openrc | 2.10-r4 | BSD-3-Clause | wpa_supplicant | https://w1.fi/wpa_supplicant/
+ifupdown-ng-wifi | 0.12.1-r1 | ISC | ifupdown-ng | https://github.com/ifupdown-ng/ifupdown-ng
+libsoup | 2.74.3-r0 | LGPL-2.0-or-later | libsoup | https://wiki.gnome.org/Projects/libsoup
+webkit2gtk | 2.38.6-r0 | LGPL-2.0-or-later AND BSD-2-Clause | webkit2gtk | https://webkitgtk.org/
+yad | 12.0-r0 | GPL-3.0-or-later | yad | https://sourceforge.net/projects/yad-dialog
+networkmanager-cli | 1.40.16-r0 | GPL-2.0-or-later | networkmanager | https://wiki.gnome.org/Projects/NetworkManager
+dbus-glib | 0.112-r1 | GPL-2.0-or-later | dbus-glib | http://www.freedesktop.org/wiki/Software/DBusBindings
+libevent | 2.1.12-r5 | BSD-3-Clause | libevent | https://libevent.org/
+firefox-esr | 102.10.0-r0 | GPL-3.0-only AND LGPL-2.1-only AND LGPL-3.0-only AND MPL-2.0 | firefox-esr | https://www.mozilla.org/en-US/firefox/organizations/
+libreoffice-lang-en_us | 7.3.7.2-r0 | MPL-2.0 | libreoffice | https://www.libreoffice.org/
+boost1.80-locale | 1.80.0-r3 | BSL-1.0 | boost1.80 | https://www.boost.org/
+box2d | 2.4.1-r1 | MIT | box2d | https://box2d.org/
+librevenge | 0.0.4-r10 | MPL-2.0 | librevenge | https://sourceforge.net/projects/libwpd/
+libcdr | 0.1.7-r8 | MPL-2.0 | libcdr | https://wiki.documentfoundation.org/DLP/Libraries/libcdr
+clucene | 2.3.3.4-r16 | LGPL-2.0-or-later or Apache-2.0 | clucene | https://www.sourceforge.net/projects/clucene
+clucene-contribs | 2.3.3.4-r16 | LGPL-2.0-or-later or Apache-2.0 | clucene | https://www.sourceforge.net/projects/clucene
+libexttextcat | 3.4.6-r0 | MPL-2.0 | libexttextcat | https://wiki.documentfoundation.org/Libexttextcat
+libfreehand | 0.1.2-r8 | MPL-2.0 | libfreehand | https://wiki.documentfoundation.org/DLP/Libraries/libfreehand
+gpgmepp | 1.18.0-r0 | LGPL-2.1-or-later GPL-3.0-or-later | gpgme | https://www.gnupg.org/related_software/gpgme/
+libhunspell | 1.7.1-r0 | GPL-2.0-or-later LGPL-2.0-or-later MPL-1.1 | hunspell | https://hunspell.github.io/
+liblangtag | 0.6.4-r0 | LGPL-3.0-or-later OR MPL-2.0 | liblangtag | https://bitbucket.org/tagoh/liblangtag
+gdbm | 1.23-r0 | GPL-3.0-or-later | gdbm | https://www.gnu.org/software/gdbm/
+libsasl | 2.1.28-r3 | custom | cyrus-sasl | https://www.cyrusimap.org/sasl/
+libldap | 2.6.3-r6 | OLDAP-2.8 | openldap | https://www.openldap.org/
+mariadb-connector-c | 3.3.3-r0 | LGPL-2.1-or-later | mariadb-connector-c | https://mariadb.org/
+libmspub | 0.1.4-r16 | MPL-2.0 | libmspub | https://wiki.documentfoundation.org/DLP/Libraries/libmspub
+libmwaw | 0.3.21-r0 | MPL-2.0 | libmwaw | https://sourceforge.net/projects/libmwaw/
+mythes | 1.2.4-r2 | GPL-2.0-or-later LGPL-2.0-or-later MPL-1.1 | mythes | https://hunspell.sourceforge.net/
+libnumbertext | 1.0.11-r0 | BSD-3-Clause | libnumbertext | https://github.com/Numbertext/libnumbertext
+libodfgen | 0.1.8-r4 | MPL-2.0 | libodfgen | https://sourceforge.net/projects/libwpd/
+boost1.80-filesystem | 1.80.0-r3 | BSL-1.0 | boost1.80 | https://www.boost.org/
+boost1.80-iostreams | 1.80.0-r3 | BSL-1.0 | boost1.80 | https://www.boost.org/
+boost1.80-program_options | 1.80.0-r3 | BSL-1.0 | boost1.80 | https://www.boost.org/
+libixion | 0.17.0-r2 | MPL-2.0 | libixion | https://gitlab.com/ixion/ixion
+liborcus | 0.17.2-r2 | MPL-2.0 | liborcus | https://gitlab.com/orcus/orcus
+libpagemaker | 0.0.4-r6 | MPL-2.0 | libpagemaker | https://wiki.documentfoundation.org/DLP/Libraries/libpagemaker
+mpdecimal | 2.5.1-r1 | BSD-2-Clause | mpdecimal | https://www.bytereef.org/mpdecimal/index.html
+python3 | 3.10.15-r0 | PSF-2.0 | python3 | https://www.python.org/
+libqxp | 0.0.2-r8 | MPL-2.0 | libqxp | https://wiki.documentfoundation.org/DLP/Libraries/libqxp
+yajl | 2.1.0-r5 | MIT | yajl | https://lloyd.github.io/yajl/
+raptor2 | 2.0.15-r5 | LGPL-2.1-or-later | raptor2 | https://librdf.org/raptor
+rasqal | 0.9.33-r3 | LGPL-2.1-or-later | rasqal | https://librdf.org/
+redland | 1.0.17-r2 | LGPL-2.1-or-later | redland | https://librdf.org/
+libstaroffice | 0.0.7-r5 | MPL-2.0 | libstaroffice | https://github.com/fosnola/libstaroffice
+libvisio | 0.1.7-r7 | MPL-2.0 | libvisio | https://wiki.documentfoundation.org/DLP/Libraries/libvisio
+libwpd | 0.10.3-r1 | MPL-2.0 LGPL-2.1-or-later | libwpd | https://sourceforge.net/p/libwpd/
+libwpg | 0.3.3-r1 | MPL-2.0 LGPL-2.1-or-later | libwpg | https://sourceforge.net/projects/libwpg/
+xmlsec | 1.2.41-r0 | MIT | xmlsec | https://github.com/lsh123/xmlsec/
+xmlsec-nss | 1.2.41-r0 | MIT | xmlsec | https://github.com/lsh123/xmlsec/
+libzmf | 0.0.2-r14 | MPL-2.0 | libzmf | https://wiki.documentfoundation.org/DLP/Libraries/libzmf
+libreoffice-common | 7.3.7.2-r0 | MPL-2.0 | libreoffice | https://www.libreoffice.org/
+libetonyek | 0.1.10-r4 | MPL-2.0 | libetonyek | https://wiki.documentfoundation.org/DLP/Libraries/libetonyek
+libwps | 0.4.12-r1 | MPL-2.0 | libwps | https://sourceforge.net/projects/libwps/
+libreoffice-calc | 7.3.7.2-r0 | MPL-2.0 | libreoffice | https://www.libreoffice.org/
+libreoffice-lang-cs | 7.3.7.2-r0 | MPL-2.0 | libreoffice | https://www.libreoffice.org/
+libabw | 0.1.3-r1 | MPL-2.0 | libabw | https://wiki.documentfoundation.org/DLP/Libraries/libabw
+libe-book | 0.1.3-r18 | MPL-2.0 | libe-book | https://sourceforge.net/projects/libebook/
+libepubgen | 0.1.1-r1 | MPL-2.0 | libepubgen | https://sourceforge.net/projects/libepubgen/
+libreoffice-writer | 7.3.7.2-r0 | MPL-2.0 | libreoffice | https://www.libreoffice.org/
+libmagic | 5.43-r0 | BSD-2-Clause | file | https://www.darwinsys.com/file/
+file | 5.43-r0 | BSD-2-Clause | file | https://www.darwinsys.com/file/
