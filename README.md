@@ -34,3 +34,21 @@ See `DISCLAIMER.txt`, `LICENSE-JANIX.txt`, `THIRD-PARTY-LICENSES.txt`, and `SOUR
 
 <img width="1465" height="1074" alt="vejvy janix" src="https://github.com/user-attachments/assets/eb0b641c-7607-4cd5-8fb2-87c2f86154ff" />
 
+
+JANIX Nano Core x86
+První veřejně dostupná testovací verze. 
+Vzhledem k určení na starší průmyslový počítač s dotykovým panelem je celé rozhraní velice jednoduché a je nutné s tím počítat. Velice profesionální verze JANIXU bude x64
+Vlastní aplikace:
+-Instalační služba s podporou vlastních instalačních souborů .janix (umožňuje snadno rozeznat mnou vydané aktualizace a opravy)
+-90% Grafického rozhraní, zbývající část je dostupné free
+-Správce spuštěných aplikací a procesů a ukazatel grafického vytížení CPU/HDD/SÍTĚ/WiFi
+-Textový editor kompatibilní s formáty poznámkové bloku z Windows (podpora kopírování a vkládání vč. terminálu)
+-Kalkulačka
+-SW klávesnice
+-Centrum pro dotykové ovládání a kalibraci
+-GPIO Industrial s automatickou detekcí kompatibilního rozhraní
+Mnoho dalších funkcí.
+
+-Grafické rozhraní z JANIX x64 bude v budoucnu přeneseno na současný JANIX Nano Core x86
+
+V případě nálezu chyb mi můžete poslat podnět k opravě avšak x86 verze není aktuálně prioritou.
